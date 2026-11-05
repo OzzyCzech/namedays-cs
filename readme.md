@@ -13,8 +13,8 @@ Simple library to get Czech name days (`jmeniny`, `svátek`) for a given date.
 You can import the whole module or just specific functions:
 
 ```javascript
-import * as namedays from 'namedays-cs';
-import {getNameDay} from 'namedays-cs';
+import * as namedays from "namedays-cs";
+import { getNameDay } from "namedays-cs";
 ```
 
 ## Getting Name Days
@@ -22,19 +22,19 @@ import {getNameDay} from 'namedays-cs';
 You can get name days for a given date:
 
 ```javascript
-import {getNameDay} from 'namedays-cs';
+import { getNameDay } from "namedays-cs";
 
 const date = new Date(2024, 11, 24); // 24. december 2024
 
 // Get name days for a given date
 getNameDay(date); // ['Adam', 'Eva']
-getNameDay(date).join(' a '); // Adam a Eva
+getNameDay(date).join(" a "); // Adam a Eva
 ```
 
 It is possible that there are no name days for a given date:
 
 ```javascript
-import {getNameDay} from 'namedays-cs';
+import { getNameDay } from "namedays-cs";
 
 const date = new Date(2024, 11, 25); // 25. december 2024
 
@@ -46,12 +46,12 @@ getNameDay(date); // [] (empty array)
 You can find when a person has their name day:
 
 ```javascript
-import {getDateByName} from 'namedays-cs';
+import { getDateByName } from "namedays-cs";
 
-getDateByName('Roman'); // ['08-09']
-getDateByName('roman'); // ['08-09'] (case-insensitive)
-getDateByName('Petr'); // ['02-22', '06-29'] (multiple dates)
-getDateByName('Božetěcha'); // [] (not found)
+getDateByName("Roman"); // ['08-09']
+getDateByName("roman"); // ['08-09'] (case-insensitive)
+getDateByName("Petr"); // ['02-22', '06-29'] (multiple dates)
+getDateByName("Božetěcha"); // [] (not found)
 ```
 
 ## Credits
@@ -62,4 +62,4 @@ getDateByName('Božetěcha'); // [] (not found)
 
 [MIT](./LICENSE)
 
-Made with ❤️ by the [Roman Ožana](https://ozana.cz)     
+Made with ❤️ by the [Roman Ožana](https://ozana.cz)
